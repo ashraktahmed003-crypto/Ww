@@ -1,0 +1,134 @@
+/* إعدادات عامة */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0d0d0d;
+  color: white;
+  text-align: center;
+}
+
+/* الهيدر */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+}
+
+header h2 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+header h2 span {
+  color: orange;
+}
+
+header .menu i {
+  font-size: 24px;
+  color: orange;
+  cursor: pointer;
+}
+
+/* القسم الرئيسي */
+.hero {
+  margin-top: 40px;
+}
+
+.hero .image {
+  width: 180px;
+  height: 180px;
+  margin: auto;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 0 30px orange;
+}
+
+.hero .image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin: 20px 0 10px;
+}
+
+.hero h1 span {
+  color: orange;
+}
+
+.hero h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.hero h2 span {
+  color: orange;
+}
+
+.hero p {
+  color: #bbb;
+  margin-bottom: 20px;
+}
+
+/* السوشيال */
+.social {
+  margin: 20px 0;
+}
+
+.social a {
+  color: orange;
+  margin: 0 10px;
+  font-size: 22px;
+  transition: 0.3s;
+}
+
+.social a:hover {
+  color: white;
+}
+
+/* الأزرار */
+.buttons {
+  margin-top: 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 25px;
+  border-radius: 25px;
+  margin: 5px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.hire {
+  background: orange;
+  color: black;
+  box-shadow: 0 0 20px orange;
+}
+
+.hire:hover {
+  background: white;
+  color: black;
+}
+
+.contact {
+  border: 2px solid orange;
+  color: orange;
+}
+
+.contact:hover {
+  background: orange;
+  color: black;
+}
+
+
+
+
+ 
